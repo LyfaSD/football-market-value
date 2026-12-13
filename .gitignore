@@ -1,0 +1,12 @@
+# data and generated output (re-created by `python code.py`)
+raw_data/
+project_output/
+*.csv.gz
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# misc
+*.zip
+.DS_Store

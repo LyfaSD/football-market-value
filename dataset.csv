@@ -1,0 +1,4 @@
+table,url,description
+players,https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data/players.csv.gz,"Transfermarkt players table (public mirror of the Kaggle dataset davidcariboo/player-scores)"
+appearances,https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data/appearances.csv.gz,"One row per player per match (about 1.9 million rows)"
+player_valuations,https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data/player_valuations.csv.gz,"Market value history of each player"
